@@ -2,8 +2,8 @@
   "name": "dep-test",
   "version": "1.0.0",
   "dependencies": {
-    "expres": "^4.18.2",
-    "reac": "^18.2.0"
+    "expres": "0.0.5",
+    "reac": "0.0.0"
   }
 }
 
